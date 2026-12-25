@@ -1,0 +1,5 @@
+interface:
+  display_name: "Write a trip journal"
+  short_description: "Turn trip memories and photos into a story."
+  default_prompt: "Help me write a Travel Days journal. Ask me about the story I want to tell before drafting."
+

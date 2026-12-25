@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "travel-days": {
+      "type": "http",
+      "url": "https://travel.v17.in/mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "travel-days",
+  "displayName": "Travel Days",
+  "version": "0.2.0",
+  "description": "Plan your trips with Claude: start one from what you have booked, plan each day, and keep booking emails with the trip.",
+  "author": {
+    "name": "Harsha Lingampally"
+  },
+  "homepage": "https://travel.v17.in",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://travel.v17.in/privacy"
+}
